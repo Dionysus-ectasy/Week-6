@@ -29,7 +29,7 @@ The analysis is done in a Jupyter Notebook and the dashboard is built with Plotl
 | Resource | Link |
 |---|---|
 | GitHub repository | https://github.com/Dionysus-ectasy/Week-6 |
-| Google Drive project folder | [add Google Drive link here] |
+| Google Drive project folder | [https://drive.google.com/drive/folders/1ORdZdGDXWrkUO8j-Nqc_Z_Sg-qWshMMJ?usp=sharing] |
 | Recorded presentation (5 to 10 minutes) | [add recording link here] |
 | LinkedIn post | [https://lnkd.in/p/dAZSijvu] |
 | X post | [https://x.com/Deimoss003/status/2127338769535868936?a=5HpvqHnlb7_rj0fiATE&s=20] |
