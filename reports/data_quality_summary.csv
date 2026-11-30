@@ -1,0 +1,10 @@
+,count
+missing_open,11
+missing_high,8
+missing_low,8
+missing_close,0
+duplicate_symbol_date,0
+zero_volume,4
+high_lt_low,1
+close_outside_high_low,9
+nonpositive_prices,0

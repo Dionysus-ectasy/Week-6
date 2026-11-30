@@ -1,0 +1,88 @@
+/* ---------- Dash component theme (dark glass inputs, dropdowns, date picker, sliders) ---------- */
+html:root {
+  --Dash-Fill-Inverse-Strong: #0E1A24;
+  --Dash-Text-Primary: #F4F1EA;
+  --Dash-Text-Strong: #FFFFFF;
+  --Dash-Text-Weak: #B9C4CC;
+  --Dash-Text-Disabled: #7C8A94;
+  --Dash-Stroke-Strong: rgba(244,241,234,.40);
+  --Dash-Stroke-Weak: rgba(244,241,234,.16);
+  --Dash-Fill-Interactive-Strong: #7AB8F5;
+  --Dash-Fill-Interactive-Weak: rgba(244,241,234,.07);
+  --Dash-Fill-Primary-Hover: rgba(244,241,234,.09);
+  --Dash-Fill-Primary-Active: rgba(244,241,234,.16);
+  --Dash-Fill-Disabled: rgba(244,241,234,.10);
+  --Dash-Shading-Strong: rgba(0,0,0,.55);
+  --Dash-Shading-Weak: rgba(0,0,0,.35);
+  --Dash-Tooltip-Background-Color: #0E1A24;
+  --Dash-Tooltip-Border-Color: rgba(244,241,234,.30);
+}
+.page { --Dash-Fill-Interactive-Strong: var(--accent); }
+
+/* ---------- Page background: aurora photo, blurred and darkened for contrast ---------- */
+body {
+  margin: 0; color: #F4F1EA; font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  background:
+    linear-gradient(180deg, rgba(4,9,14,.58) 0%, rgba(4,9,14,.70) 40%, rgba(4,9,14,.82) 100%),
+    url("aurora.jpg") center top / cover no-repeat fixed #07111A;
+}
+
+/* ---------- Sidebar ---------- */
+.sidebar { position: fixed; top: 0; left: 0; bottom: 0; width: 280px; background: rgba(4,9,14,.78); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+  border-right: 1px solid rgba(255,255,255,.12); padding: 22px 18px; overflow-y: auto; box-sizing: border-box; }
+.brand { margin-bottom: 22px; }
+.brand-top { font-size: 30px; font-weight: 800; letter-spacing: 1px; color: #F5B94A; text-shadow: 0 0 18px rgba(245,185,74,.45); }
+.brand-sub { font-size: 12px; color: #B9C4CC; letter-spacing: 3px; text-transform: uppercase; }
+.nav { display: flex; flex-direction: column; gap: 6px; margin-bottom: 26px; }
+.nav-link { display: flex; align-items: center; gap: 10px; padding: 11px 14px; border-radius: 10px; color: #B9C4CC; text-decoration: none; font-weight: 600; border: 1px solid transparent; }
+.nav-link .dot { width: 9px; height: 9px; border-radius: 50%; flex: none; }
+.nav-link:hover { background: rgba(255,255,255,.07); color: #F4F1EA; }
+.nav-link.active { background: rgba(255,255,255,.09); color: var(--a); border-color: var(--a); box-shadow: 0 0 16px -4px var(--a); }
+.side-label { font-size: 11px; letter-spacing: 3px; color: #B9C4CC; margin-bottom: 10px; }
+.filters label { display: block; font-size: 13px; color: #B9C4CC; margin-bottom: 6px; }
+.selected-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.chip { font-size: 12px; font-weight: 700; padding: 3px 9px; border: 1px solid; border-radius: 999px; background: rgba(255,255,255,.05); }
+.selected-list .none { font-size: 12px; color: #B9C4CC; }
+.btn { margin-top: 16px; width: 100%; padding: 10px; border-radius: 10px; border: 1px solid #F5B94A; background: transparent; color: #F5B94A; font-weight: 700; cursor: pointer; }
+.btn:hover { background: rgba(245,185,74,.14); }
+.side-note { margin-top: 12px; font-size: 12px; color: #B9C4CC; }
+
+/* ---------- Content ---------- */
+.content { margin-left: 280px; padding: 24px 32px 40px 32px; }
+.page { --accent: #7AB8F5; }
+.page-header { position: relative; overflow: hidden; border-radius: 18px; padding: 26px 30px; margin-bottom: 20px; border: 1px solid rgba(255,255,255,.14);
+  background: linear-gradient(90deg, rgba(4,9,14,.82) 0%, rgba(4,9,14,.45) 55%, rgba(4,9,14,.10) 100%), url("aurora.jpg") 50% 28% / cover no-repeat; }
+.page-header h1 { margin: 0 0 6px 0; font-size: 28px; text-shadow: 0 2px 14px rgba(0,0,0,.6); }
+.page-header h1::after { content: ""; display: block; width: 54px; height: 3px; margin-top: 8px; border-radius: 2px; background: var(--accent); }
+.page-header p { margin: 0; color: #DCE3E8; max-width: 760px; }
+
+/* ---------- Frosted-glass cards ---------- */
+.kpi, .panel, .controls, .table-wrap { background: rgba(8,15,22,.58); backdrop-filter: blur(14px) saturate(120%); -webkit-backdrop-filter: blur(14px) saturate(120%);
+  border: 1px solid rgba(255,255,255,.13); border-radius: 14px; }
+.kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-bottom: 18px; }
+.kpi { padding: 16px 18px; border-left: 3px solid var(--accent); }
+.kpi-title { font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: #B9C4CC; }
+.kpi-value { font-size: 26px; font-weight: 800; color: var(--accent); margin-top: 6px; }
+.kpi-note { font-size: 12px; color: #B9C4CC; margin-top: 4px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 16px; margin-bottom: 16px; }
+.panel { padding: 8px; margin-bottom: 16px; }
+.grid-2 .panel { margin-bottom: 0; }
+.controls { display: flex; flex-wrap: wrap; gap: 22px; align-items: flex-end; margin-bottom: 16px; padding: 14px 16px; }
+.controls label { display: block; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #B9C4CC; margin-bottom: 6px; }
+.controls .ctl { min-width: 200px; }
+.controls .wide { min-width: 320px; flex: 1; }
+.table-wrap { padding: 14px 16px; margin-bottom: 16px; overflow-x: auto; }
+.table-title { font-size: 16px; font-weight: 700; margin-bottom: 10px; }
+.data-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.data-table th { text-align: right; color: #B9C4CC; font-weight: 600; padding: 8px 10px; border-bottom: 1px solid rgba(255,255,255,.18); }
+.data-table td { text-align: right; padding: 8px 10px; border-bottom: 1px solid rgba(255,255,255,.08); }
+.data-table th:first-child, .data-table td:first-child { text-align: left; font-weight: 700; color: var(--accent); }
+.corr { font-size: 14px; color: #D3DBE0; margin: 4px 2px 16px; padding: 10px 14px; border-radius: 12px; background: rgba(8,15,22,.50); border-left: 3px solid var(--accent); }
+.corr b { color: var(--accent); }
+.footnote { margin-top: 24px; font-size: 12px; color: #B9C4CC; border-top: 1px solid rgba(255,255,255,.15); padding-top: 12px; }
+
+/* ---------- Layer order fix: dropdowns and calendars must sit above the cards ---------- */
+.sidebar { z-index: 60; overflow: visible; }
+.controls { position: relative; z-index: 30; overflow: visible; }
+.kpi, .panel, .table-wrap, .corr { position: relative; z-index: 1; }
+.page-header { position: relative; z-index: 0; }
